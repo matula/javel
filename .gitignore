@@ -44,3 +44,7 @@ temp/
 *.tmp
 *.swp
 *.swo
+
+CLAUDE.md
+AGENTS.md
+PLAN.md
